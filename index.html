@@ -3,478 +3,564 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ocean View Homes in Florianópolis — South Island Guide</title>
+<title>Ocean View Homes — Florianópolis South Island</title>
+<meta name="description" content="Curated oceanfront property guide for the south island of Florianópolis, Brazil. Campeche, Morro das Pedras, Armação — for American buyers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--ocean:#0a4d68;--sand:#f5e6ca;--foam:#e8f4f8;--coral:#e07a5f;--deep:#081c2c;--gold:#d4a574;--text:#1a1a2e;--muted:#64748b;--card:#fff;--success:#22c55e;--accent:#2196F3}
-body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--foam);color:var(--text);line-height:1.7}
-.hero{background:linear-gradient(135deg,var(--deep) 0%,var(--ocean) 40%,#0e7490 100%);color:#fff;padding:80px 20px 60px;text-align:center;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;bottom:-2px;left:0;right:0;height:80px;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 1200 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0,40 C300,80 600,0 1200,40 L1200,80 L0,80Z' fill='%23e8f4f8'/%3E%3C/svg%3E");background-size:cover}
-.hero h1{font-size:clamp(2rem,5vw,3.5rem);font-weight:800;margin-bottom:12px;letter-spacing:-1px}
-.hero p{font-size:1.15rem;opacity:.9;max-width:700px;margin:0 auto 20px}
-.hero .subtitle{font-size:1rem;opacity:.7;font-style:italic}
-.container{max-width:1200px;margin:0 auto;padding:0 20px}
+:root{--ocean:#0a4d68;--sand:#f5e6ca;--foam:#f0f7fa;--coral:#e07a5f;--deep:#061824;--gold:#d4a574;--text:#1a1a2e;--muted:#64748b;--card:#fff;--success:#16a34a;--accent:#0284c7;--border:#e2e8f0;--radius:16px}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--foam);color:var(--text);line-height:1.7;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--accent);text-decoration:none}
 
-.section{padding:60px 0}
-.section-title{font-size:2rem;font-weight:700;color:var(--ocean);margin-bottom:8px;letter-spacing:-.5px}
-.section-subtitle{color:var(--muted);font-size:1.05rem;margin-bottom:40px}
+/* Hero */
+.hero{position:relative;min-height:85vh;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,24,36,.3) 0%,rgba(6,24,36,.65) 60%,rgba(6,24,36,.85) 100%)}
+.hero-content{position:relative;z-index:1;max-width:800px;padding:40px 24px}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:900;letter-spacing:-2px;line-height:1.1;margin-bottom:16px;text-shadow:0 2px 20px rgba(0,0,0,.3)}
+.hero p{font-size:1.2rem;opacity:.92;margin-bottom:8px;font-weight:400}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.15);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.2);padding:8px 20px;border-radius:30px;font-size:.9rem;margin-top:16px;font-weight:500}
 
-/* Neighborhood cards */
-.neighborhoods{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-bottom:40px}
-.hood{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 4px 24px rgba(0,0,0,.06);transition:transform .2s,box-shadow .2s}
-.hood:hover{transform:translateY(-4px);box-shadow:0 8px 32px rgba(0,0,0,.12)}
-.hood-img{height:200px;background-size:cover;background-position:center;position:relative}
-.hood-img::after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 50%,rgba(0,0,0,.5))}
-.hood-name{position:absolute;bottom:12px;left:16px;color:#fff;font-size:1.4rem;font-weight:700;z-index:1}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.section{padding:72px 0}
+.section-title{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;color:var(--deep);margin-bottom:6px;letter-spacing:-.5px}
+.section-subtitle{color:var(--muted);font-size:1.05rem;margin-bottom:40px;max-width:650px}
+
+/* FX Banner */
+.fx{background:linear-gradient(135deg,var(--deep),var(--ocean));color:#fff;border-radius:var(--radius);padding:32px;margin:-40px 24px 0;position:relative;z-index:2;max-width:1200px;margin-left:auto;margin-right:auto;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.15)}
+.fx h3{font-size:1.6rem;font-weight:800;letter-spacing:-.5px}
+.fx p{opacity:.85;font-size:.95rem;line-height:1.6}
+.fx-stat{text-align:center;background:rgba(255,255,255,.1);border-radius:12px;padding:20px}
+.fx-stat .big{font-size:2.4rem;font-weight:900;display:block}
+.fx-stat .label{font-size:.85rem;opacity:.7;display:block;margin-top:4px}
+@media(max-width:700px){.fx{grid-template-columns:1fr;margin:-30px 16px 0}}
+
+/* Neighborhoods */
+.hoods{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.hood{background:var(--card);border-radius:var(--radius);overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.06);transition:transform .25s,box-shadow .25s;border:1px solid var(--border)}
+.hood:hover{transform:translateY(-6px);box-shadow:0 12px 40px rgba(0,0,0,.1)}
+.hood img{width:100%;height:200px;object-fit:cover}
 .hood-body{padding:20px}
-.hood-body p{color:var(--muted);font-size:.95rem;margin-bottom:12px}
-.hood-stats{display:flex;gap:16px;flex-wrap:wrap}
-.hood-stat{font-size:.85rem}
-.hood-stat strong{color:var(--ocean);display:block;font-size:1.1rem}
+.hood-body h3{font-size:1.2rem;font-weight:700;margin-bottom:8px;color:var(--deep)}
+.hood-body p{color:var(--muted);font-size:.9rem;margin-bottom:14px;line-height:1.6}
+.hood-tags{display:flex;gap:8px;flex-wrap:wrap}
+.hood-tag{background:var(--foam);color:var(--ocean);font-size:.78rem;padding:4px 10px;border-radius:8px;font-weight:600}
 
-/* Property grid */
-.properties{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:24px}
-.prop{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 2px 16px rgba(0,0,0,.06);transition:transform .2s}
-.prop:hover{transform:translateY(-3px)}
-.prop-img{height:220px;background-size:cover;background-position:center;position:relative}
-.prop-badge{position:absolute;top:12px;left:12px;background:var(--coral);color:#fff;padding:4px 12px;border-radius:20px;font-size:.8rem;font-weight:600}
-.prop-badge.value{background:var(--success)}
-.prop-badge.premium{background:var(--ocean)}
-.prop-body{padding:20px}
-.prop-price{font-size:1.5rem;font-weight:800;color:var(--ocean)}
-.prop-price-usd{font-size:1rem;color:var(--coral);font-weight:600}
-.prop-address{color:var(--muted);font-size:.9rem;margin:6px 0 12px}
-.prop-specs{display:flex;gap:16px;margin-bottom:14px;flex-wrap:wrap}
-.prop-spec{font-size:.85rem;color:var(--text);display:flex;align-items:center;gap:4px}
-.prop-spec svg{width:16px;height:16px;fill:var(--ocean)}
-.prop-link{display:inline-block;background:var(--ocean);color:#fff;padding:10px 24px;border-radius:10px;text-decoration:none;font-weight:600;font-size:.9rem;transition:background .2s}
-.prop-link:hover{background:var(--deep)}
-.prop-highlight{font-size:.85rem;color:var(--coral);font-weight:500;margin-bottom:10px}
+/* Properties */
+.props{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:24px}
+.prop{background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--border);box-shadow:0 1px 3px rgba(0,0,0,.04);transition:transform .25s,box-shadow .25s}
+.prop:hover{transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,.08)}
+.prop-img{position:relative;height:240px;overflow:hidden}
+.prop-img img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.prop:hover .prop-img img{transform:scale(1.03)}
+.prop-badge{position:absolute;top:14px;left:14px;padding:5px 14px;border-radius:8px;font-size:.78rem;font-weight:700;color:#fff;backdrop-filter:blur(8px)}
+.prop-badge.premium{background:rgba(10,77,104,.85)}
+.prop-badge.value{background:rgba(22,163,74,.85)}
+.prop-badge.deal{background:rgba(224,122,95,.85)}
+.prop-body{padding:22px}
+.prop-prices{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.prop-price{font-size:1.6rem;font-weight:800;color:var(--deep)}
+.prop-usd{font-size:1rem;font-weight:600;color:var(--coral)}
+.prop-addr{color:var(--muted);font-size:.88rem;margin-bottom:6px}
+.prop-note{color:var(--accent);font-size:.85rem;font-weight:500;margin-bottom:14px;line-height:1.4}
+.prop-specs{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.spec{font-size:.85rem;color:var(--text);font-weight:500}
+.spec span{color:var(--muted);font-weight:400;font-size:.78rem;display:block}
+.prop-cta{display:inline-flex;align-items:center;gap:6px;background:var(--ocean);color:#fff;padding:11px 22px;border-radius:10px;font-weight:600;font-size:.88rem;transition:background .2s}
+.prop-cta:hover{background:var(--deep);color:#fff}
 
-/* Guide section */
-.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
-.guide-card{background:var(--card);border-radius:16px;padding:28px;box-shadow:0 2px 16px rgba(0,0,0,.06)}
-.guide-card h3{color:var(--ocean);font-size:1.2rem;margin-bottom:12px;display:flex;align-items:center;gap:8px}
-.guide-card .icon{font-size:1.5rem}
-.guide-card ul{list-style:none;padding:0}
-.guide-card li{padding:6px 0;border-bottom:1px solid #eee;font-size:.93rem;color:#333}
-.guide-card li:last-child{border:none}
-.guide-card li strong{color:var(--ocean)}
+/* Guide */
+.guide{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.guide-card{background:var(--card);border-radius:var(--radius);padding:28px;border:1px solid var(--border)}
+.guide-card h3{font-size:1.1rem;font-weight:700;color:var(--deep);margin-bottom:14px;padding-bottom:12px;border-bottom:2px solid var(--foam)}
+.guide-card ul{list-style:none}
+.guide-card li{padding:7px 0;font-size:.9rem;color:#374151;line-height:1.5;display:flex;gap:8px}
+.guide-card li::before{content:'→';color:var(--accent);font-weight:700;flex-shrink:0}
+.guide-card li strong{color:var(--deep)}
 
-/* Exchange rate banner */
-.fx-banner{background:linear-gradient(135deg,var(--gold),var(--coral));color:#fff;text-align:center;padding:24px 20px;border-radius:16px;margin:40px 0}
-.fx-banner h3{font-size:1.4rem;margin-bottom:6px}
-.fx-banner p{opacity:.9}
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;counter-reset:step}
+.step{background:var(--card);border-radius:var(--radius);padding:28px;border:1px solid var(--border);position:relative;counter-increment:step}
+.step::before{content:counter(step);position:absolute;top:20px;right:20px;font-size:3rem;font-weight:900;color:var(--foam);line-height:1}
+.step h3{font-size:1.05rem;font-weight:700;color:var(--ocean);margin-bottom:10px}
+.step ul{list-style:none}
+.step li{padding:4px 0;font-size:.88rem;color:#374151;display:flex;gap:6px}
+.step li::before{content:'✓';color:var(--success);font-weight:700;flex-shrink:0}
 
-/* Tips */
-.tip-box{background:linear-gradient(135deg,#f0f9ff,#e0f2fe);border-left:4px solid var(--accent);padding:20px 24px;border-radius:0 12px 12px 0;margin:20px 0}
-.tip-box h4{color:var(--ocean);margin-bottom:6px}
+/* Tip */
+.tip{background:linear-gradient(135deg,#f0f9ff,#e0f2fe);border-left:4px solid var(--accent);padding:20px 24px;border-radius:0 var(--radius) var(--radius) 0;margin:32px 0}
+.tip h4{color:var(--ocean);margin-bottom:4px;font-size:.95rem}
+.tip p{font-size:.9rem;color:#374151}
+
+/* Search buttons */
+.search-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.search-btn{display:inline-flex;align-items:center;gap:6px;padding:12px 24px;border-radius:10px;font-weight:600;font-size:.9rem;transition:all .2s;color:#fff}
+.search-btn.primary{background:var(--ocean)}
+.search-btn.primary:hover{background:var(--deep);color:#fff}
+.search-btn.coral{background:var(--coral)}
+.search-btn.coral:hover{background:#c96a50;color:#fff}
+.search-btn.green{background:var(--success)}
+.search-btn.green:hover{background:#15803d;color:#fff}
+
+/* Map */
+.map{width:100%;height:420px;border-radius:var(--radius);border:1px solid var(--border);box-shadow:0 4px 20px rgba(0,0,0,.06)}
 
 /* Footer */
-.footer{background:var(--deep);color:rgba(255,255,255,.7);text-align:center;padding:40px 20px}
-.footer p{font-size:.9rem}
-.footer a{color:var(--gold);text-decoration:none}
-
-/* Map placeholder */
-.map-embed{width:100%;height:400px;border-radius:16px;border:none;margin:20px 0;box-shadow:0 4px 24px rgba(0,0,0,.1)}
+.footer{background:var(--deep);color:rgba(255,255,255,.6);text-align:center;padding:48px 24px;margin-top:40px}
+.footer p{font-size:.88rem;margin-bottom:6px}
+.footer a{color:var(--gold)}
+.footer strong{color:rgba(255,255,255,.85)}
 
 @media(max-width:600px){
-  .hero{padding:50px 16px 40px}
-  .hero h1{font-size:1.8rem}
-  .properties{grid-template-columns:1fr}
-  .neighborhoods{grid-template-columns:1fr}
+  .hero{min-height:70vh}
+  .props{grid-template-columns:1fr}
+  .hoods{grid-template-columns:1fr}
+  .guide{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .section{padding:48px 0}
 }
 </style>
 </head>
 <body>
 
+<!-- HERO -->
 <div class="hero">
-  <h1>Your Ocean View Home in Florianópolis</h1>
-  <p>A curated guide to the best beachfront properties on the south island — Campeche, Morro das Pedras, Armação & more</p>
-  <p class="subtitle">Prepared February 2026 &middot; For American buyers &middot; Prices in USD & BRL</p>
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1669761250869-ddbb4de70c10?w=1600&q=80&auto=format&fit=crop" alt="Florianópolis coastline">
+  </div>
+  <div class="hero-content">
+    <h1>Your Ocean View Home in Florianópolis</h1>
+    <p>A curated guide to beachfront properties on the south island — where crystal water meets smart investment</p>
+    <span class="tag">February 2026 · Prepared for American Buyers · $400–500K Budget</span>
+  </div>
+</div>
+
+<!-- FX BANNER -->
+<div class="fx container">
+  <div>
+    <h3>The American Buyer Advantage</h3>
+    <p>The Brazilian Real sits near historic lows against the dollar. At ~R$5.00/USD (vs R$3.50 in 2020), American buyers get <strong>40%+ more purchasing power</strong> than just a few years ago. A $450K budget buys what would have cost $650K+ in 2020 terms. Meanwhile, Florianópolis real estate appreciates 8-12% annually in BRL.</p>
+  </div>
+  <div style="display:flex;gap:16px">
+    <div class="fx-stat">
+      <span class="big">R$5.0</span>
+      <span class="label">per $1 USD</span>
+    </div>
+    <div class="fx-stat">
+      <span class="big">~40%</span>
+      <span class="label">more buying power vs 2020</span>
+    </div>
+  </div>
 </div>
 
 <div class="container">
 
-<!-- Exchange Rate Banner -->
-<div class="fx-banner">
-  <h3>Current Exchange: ~R$5.00 = $1 USD</h3>
-  <p>The Brazilian Real has weakened significantly from R$3.50/USD in 2020, giving American buyers roughly 40% more purchasing power. Your $400-500K budget goes far here.</p>
-</div>
-
-<!-- Neighborhoods -->
+<!-- NEIGHBORHOODS -->
 <div class="section">
   <h2 class="section-title">South Island Neighborhoods</h2>
-  <p class="section-subtitle">The south of Florianópolis offers the island's best beaches, most natural beauty, and strongest appreciation potential</p>
+  <p class="section-subtitle">The south coast offers the island's best beaches, most natural beauty, and strongest appreciation potential</p>
   
-  <div class="neighborhoods">
+  <div class="hoods">
     <div class="hood">
-      <div class="hood-img" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Praia_do_Campeche.jpg/1280px-Praia_do_Campeche.jpg')">
-        <span class="hood-name">Campeche</span>
-      </div>
+      <img src="https://images.unsplash.com/photo-1746202174073-5766c5bc3e65?w=800&q=80&auto=format&fit=crop" alt="Campeche Beach, Florianópolis" loading="lazy">
       <div class="hood-body">
-        <p>The hottest neighborhood on the south island. 4km of pristine white sand beach, surf culture, restaurants, and a booming real estate market. Closest south beach to the city center — 20 min drive. Most options in your budget.</p>
-        <div class="hood-stats">
-          <div class="hood-stat"><strong>990+</strong>houses listed</div>
-          <div class="hood-stat"><strong>R$1.5-2.5M</strong>sweet spot</div>
-          <div class="hood-stat"><strong>$300-500K</strong>USD range</div>
+        <h3>Campeche</h3>
+        <p>The hottest neighborhood on the south island. 4km of pristine white sand, surf culture, great restaurants, and a booming market. Closest south beach to the city center — 20 min drive.</p>
+        <div class="hood-tags">
+          <span class="hood-tag">990+ listings</span>
+          <span class="hood-tag">$300–500K</span>
+          <span class="hood-tag">Most options</span>
         </div>
       </div>
     </div>
 
     <div class="hood">
-      <div class="hood-img" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Morro_das_Pedras_-_Florian%C3%B3polis.jpg/1280px-Morro_das_Pedras_-_Florian%C3%B3polis.jpg')">
-        <span class="hood-name">Morro das Pedras</span>
-      </div>
+      <img src="https://images.unsplash.com/photo-1578210187819-966b2ad11495?w=800&q=80&auto=format&fit=crop" alt="Morro das Pedras coastline" loading="lazy">
       <div class="hood-body">
-        <p>Just south of Campeche. More elevated terrain means hillside homes with ocean panoramas. Newer developments with gated communities. Quieter, more residential feel. Strong appreciation as Campeche prices push buyers south.</p>
-        <div class="hood-stats">
-          <div class="hood-stat"><strong>221</strong>houses listed</div>
-          <div class="hood-stat"><strong>R$750K-1.8M</strong>range</div>
-          <div class="hood-stat"><strong>$150-360K</strong>USD range</div>
+        <h3>Morro das Pedras</h3>
+        <p>Just south of Campeche. Elevated terrain means hillside homes with ocean panoramas. Newer gated communities. Quieter, more residential. Strong appreciation as Campeche prices push buyers south.</p>
+        <div class="hood-tags">
+          <span class="hood-tag">221 listings</span>
+          <span class="hood-tag">$150–360K</span>
+          <span class="hood-tag">Ocean views</span>
         </div>
       </div>
     </div>
 
     <div class="hood">
-      <div class="hood-img" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Praia_da_Arma%C3%A7%C3%A3o_%28Florian%C3%B3polis%29.jpg/1280px-Praia_da_Arma%C3%A7%C3%A3o_%28Florian%C3%B3polis%29.jpg')">
-        <span class="hood-name">Armação do Pântano do Sul</span>
-      </div>
+      <img src="https://images.unsplash.com/photo-1687783322979-4cb855db0794?w=800&q=80&auto=format&fit=crop" alt="Armação beach" loading="lazy">
       <div class="hood-body">
-        <p>Historic fishing village with dramatic coastal scenery. The most "authentic" south island feel — cobblestone streets, local restaurants, whale watching in season. Less developed = higher appreciation potential but fewer amenities.</p>
-        <div class="hood-stats">
-          <div class="hood-stat"><strong>90</strong>houses listed</div>
-          <div class="hood-stat"><strong>R$1-2.5M</strong>range</div>
-          <div class="hood-stat"><strong>$200-500K</strong>USD range</div>
+        <h3>Armação do Pântano do Sul</h3>
+        <p>Historic fishing village with dramatic coastal scenery. Cobblestone streets, local seafood restaurants, whale watching in season (Jul-Nov). Less developed = higher appreciation potential.</p>
+        <div class="hood-tags">
+          <span class="hood-tag">90 listings</span>
+          <span class="hood-tag">$200–500K</span>
+          <span class="hood-tag">Most authentic</span>
         </div>
       </div>
     </div>
 
     <div class="hood">
-      <div class="hood-img" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Pantano_do_Sul.jpg/1280px-Pantano_do_Sul.jpg')">
-        <span class="hood-name">Pântano do Sul / Açores</span>
-      </div>
+      <img src="https://images.unsplash.com/photo-1602094330543-eec4e34b4e62?w=800&q=80&auto=format&fit=crop" alt="Fishing boats in Pântano do Sul" loading="lazy">
       <div class="hood-body">
-        <p>The southernmost tip. Working fishing village with incredible authenticity. Stunning untouched coastline. Lowest prices on the south island — maximum appreciation upside. Best for buyers willing to trade convenience for character.</p>
-        <div class="hood-stats">
-          <div class="hood-stat"><strong>~60</strong>houses listed</div>
-          <div class="hood-stat"><strong>R$700K-1.5M</strong>range</div>
-          <div class="hood-stat"><strong>$140-300K</strong>USD range</div>
+        <h3>Pântano do Sul / Açores</h3>
+        <p>The southernmost tip. Working fishing village with incredible authenticity and untouched coastline. Lowest prices on the south island — maximum appreciation upside for patient buyers.</p>
+        <div class="hood-tags">
+          <span class="hood-tag">~60 listings</span>
+          <span class="hood-tag">$140–300K</span>
+          <span class="hood-tag">Best upside</span>
         </div>
       </div>
     </div>
   </div>
 </div>
 
-<!-- Map -->
-<div class="section">
+<!-- MAP -->
+<div class="section" style="padding-top:0">
   <h2 class="section-title">Location</h2>
-  <p class="section-subtitle">All neighborhoods are on the south coast of Florianópolis island</p>
-  <iframe class="map-embed" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d56583.5!2d-48.48!3d-27.68!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbr!4v1708540000000" allowfullscreen loading="lazy"></iframe>
+  <p class="section-subtitle">All neighborhoods sit along the south coast of the island of Santa Catarina</p>
+  <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d56583.5!2d-48.48!3d-27.68!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sbr" allowfullscreen loading="lazy"></iframe>
 </div>
 
-<!-- Featured Properties -->
+<!-- FEATURED PROPERTIES -->
 <div class="section">
   <h2 class="section-title">Featured Properties</h2>
-  <p class="section-subtitle">Hand-picked listings in your $400-500K range from Campeche and surrounding neighborhoods</p>
+  <p class="section-subtitle">Hand-picked from current listings. Prices as of February 2026 — all in your $400–500K target range (plus a few value picks below budget)</p>
 
-  <div class="properties">
+  <div class="props">
 
     <div class="prop">
-      <div class="prop-img" style="background-image:url('https://resizedimgs.vivareal.com/img/vr-listing/64a0e749f82afd34ec13f81ade8b37a2/casa-com-3-quartos-a-venda-200m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297')">
-        <span class="prop-badge premium">Rua do Farol</span>
+      <div class="prop-img">
+        <img src="https://resizedimgs.vivareal.com/img/vr-listing/64a0e749f82afd34ec13f81ade8b37a2/casa-com-3-quartos-a-venda-200m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297" alt="House on Rua do Farol, Campeche" loading="lazy">
+        <span class="prop-badge premium">Lighthouse Street</span>
       </div>
       <div class="prop-body">
-        <div class="prop-price">R$ 2,150,000 <span class="prop-price-usd">~$430,000 USD</span></div>
-        <div class="prop-address">Rua do Farol, Campeche</div>
-        <div class="prop-highlight">"Rua do Farol" means Lighthouse Street — likely elevated with views</div>
-        <div class="prop-specs">
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg> 200 m²</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V7H1v10h22v-6c0-2.21-1.79-4-4-4z"/></svg> 3 bed</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 7c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm5 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM4 14v-2c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v2"/></svg> 2 bath</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg> 3 cars</span>
+        <div class="prop-prices">
+          <span class="prop-price">R$2,150,000</span>
+          <span class="prop-usd">~$430K USD</span>
         </div>
-        <a class="prop-link" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2500000&priceMin=2000000" target="_blank">View on VivaReal →</a>
+        <div class="prop-addr">Rua do Farol, Campeche</div>
+        <div class="prop-note">"Rua do Farol" = Lighthouse Street — elevated position, likely ocean views</div>
+        <div class="prop-specs">
+          <div class="spec">200m²<span>built area</span></div>
+          <div class="spec">3 bed<span>quartos</span></div>
+          <div class="spec">2 bath<span>banheiros</span></div>
+          <div class="spec">3 cars<span>vagas</span></div>
+        </div>
+        <a class="prop-cta" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2500000&priceMin=2000000" target="_blank">View Listing →</a>
       </div>
     </div>
 
     <div class="prop">
-      <div class="prop-img" style="background-image:url('https://resizedimgs.vivareal.com/img/vr-listing/6967a0f820dffb9cbc5b57db65e1493c/casa-com-3-quartos-a-venda-220m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297')">
-        <span class="prop-badge premium">Marinas do Campeche</span>
+      <div class="prop-img">
+        <img src="https://resizedimgs.vivareal.com/img/vr-listing/6967a0f820dffb9cbc5b57db65e1493c/casa-com-3-quartos-a-venda-220m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297" alt="House at Marinas do Campeche" loading="lazy">
+        <span class="prop-badge premium">Beachfront Zone</span>
       </div>
       <div class="prop-body">
-        <div class="prop-price">R$ 2,250,000 <span class="prop-price-usd">~$450,000 USD</span></div>
-        <div class="prop-address">Rua Marinas do Campeche, Campeche</div>
-        <div class="prop-highlight">"Marinas" address — beachfront development area</div>
-        <div class="prop-specs">
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg> 220 m²</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V7H1v10h22v-6c0-2.21-1.79-4-4-4z"/></svg> 3 bed</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 7c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm5 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM4 14v-2c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v2"/></svg> 3 bath</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg> 2 cars</span>
+        <div class="prop-prices">
+          <span class="prop-price">R$2,250,000</span>
+          <span class="prop-usd">~$450K USD</span>
         </div>
-        <a class="prop-link" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2500000&priceMin=2000000" target="_blank">View on VivaReal →</a>
+        <div class="prop-addr">Rua Marinas do Campeche, Campeche</div>
+        <div class="prop-note">"Marinas" = beachfront development zone, steps from the sand</div>
+        <div class="prop-specs">
+          <div class="spec">220m²<span>built area</span></div>
+          <div class="spec">3 bed<span>quartos</span></div>
+          <div class="spec">3 bath<span>banheiros</span></div>
+          <div class="spec">2 cars<span>vagas</span></div>
+        </div>
+        <a class="prop-cta" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2500000&priceMin=2000000" target="_blank">View Listing →</a>
       </div>
     </div>
 
     <div class="prop">
-      <div class="prop-img" style="background-image:url('https://resizedimgs.vivareal.com/img/vr-listing/1cd846ecd4535f636453fd07682e3f6e/casa-com-3-quartos-a-venda-210m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297')">
+      <div class="prop-img">
+        <img src="https://resizedimgs.vivareal.com/img/vr-listing/aa0aa01966b31b0902010b8ac2a107bb/casa-com-6-quartos-a-venda-390m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297" alt="Large house on Rua Laureano" loading="lazy">
+        <span class="prop-badge deal">Best Deal</span>
+      </div>
+      <div class="prop-body">
+        <div class="prop-prices">
+          <span class="prop-price">R$2,400,000</span>
+          <span class="prop-usd">~$480K USD</span>
+        </div>
+        <div class="prop-addr">Rua Laureano, Campeche</div>
+        <div class="prop-note">390m² — nearly double the size of comparable listings. 6 beds, 10 parking. Huge rental income potential.</div>
+        <div class="prop-specs">
+          <div class="spec">390m²<span>built area</span></div>
+          <div class="spec">6 bed<span>quartos</span></div>
+          <div class="spec">4 bath<span>banheiros</span></div>
+          <div class="spec">10 cars<span>vagas</span></div>
+        </div>
+        <a class="prop-cta" href="https://www.vivareal.com.br/imovel/casa-6-quartos-campeche-florianopolis-com-garagem-390m2-venda-RS2400000-id-2870362663/" target="_blank">View Listing →</a>
+      </div>
+    </div>
+
+    <div class="prop">
+      <div class="prop-img">
+        <img src="https://resizedimgs.vivareal.com/img/vr-listing/1cd846ecd4535f636453fd07682e3f6e/casa-com-3-quartos-a-venda-210m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297" alt="Modern house on Rua Olavo Juvenal Ramos" loading="lazy">
         <span class="prop-badge value">Great Value</span>
       </div>
       <div class="prop-body">
-        <div class="prop-price">R$ 2,200,000 <span class="prop-price-usd">~$440,000 USD</span></div>
-        <div class="prop-address">Rua Olavo Juvenal Ramos, Campeche</div>
-        <div class="prop-highlight">210m² with 4 bathrooms + 4 parking spots — spacious</div>
-        <div class="prop-specs">
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg> 210 m²</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V7H1v10h22v-6c0-2.21-1.79-4-4-4z"/></svg> 3 bed</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 7c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm5 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM4 14v-2c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v2"/></svg> 4 bath</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg> 4 cars</span>
+        <div class="prop-prices">
+          <span class="prop-price">R$2,200,000</span>
+          <span class="prop-usd">~$440K USD</span>
         </div>
-        <a class="prop-link" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2500000&priceMin=2000000" target="_blank">View on VivaReal →</a>
+        <div class="prop-addr">Rua Olavo Juvenal Ramos, Campeche</div>
+        <div class="prop-note">210m² with 4 bathrooms + 4 parking spots — spacious, modern construction</div>
+        <div class="prop-specs">
+          <div class="spec">210m²<span>built area</span></div>
+          <div class="spec">3 bed<span>quartos</span></div>
+          <div class="spec">4 bath<span>banheiros</span></div>
+          <div class="spec">4 cars<span>vagas</span></div>
+        </div>
+        <a class="prop-cta" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2500000&priceMin=2000000" target="_blank">View Listing →</a>
       </div>
     </div>
 
     <div class="prop">
-      <div class="prop-img" style="background-image:url('https://resizedimgs.vivareal.com/img/vr-listing/d46ab3319079cb1d54a376f09718037a/casa-com-3-quartos-a-venda-219m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297')">
-        <span class="prop-badge premium">High-End</span>
+      <div class="prop-img">
+        <img src="https://resizedimgs.vivareal.com/img/vr-listing/d46ab3319079cb1d54a376f09718037a/casa-com-3-quartos-a-venda-219m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297" alt="House on Rua João Rocha" loading="lazy">
+        <span class="prop-badge premium">Top of Budget</span>
       </div>
       <div class="prop-body">
-        <div class="prop-price">R$ 2,500,000 <span class="prop-price-usd">~$500,000 USD</span></div>
-        <div class="prop-address">Rua João Rocha, Campeche</div>
-        <div class="prop-highlight">219m², top of budget — 4 bath, modern build</div>
-        <div class="prop-specs">
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg> 219 m²</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V7H1v10h22v-6c0-2.21-1.79-4-4-4z"/></svg> 3 bed</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 7c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm5 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM4 14v-2c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v2"/></svg> 4 bath</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg> 2 cars</span>
+        <div class="prop-prices">
+          <span class="prop-price">R$2,500,000</span>
+          <span class="prop-usd">~$500K USD</span>
         </div>
-        <a class="prop-link" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2500000&priceMin=2000000" target="_blank">View on VivaReal →</a>
+        <div class="prop-addr">Rua João Rocha, Campeche</div>
+        <div class="prop-note">219m², 4 bathrooms, modern build. Top of budget but highest finish quality.</div>
+        <div class="prop-specs">
+          <div class="spec">219m²<span>built area</span></div>
+          <div class="spec">3 bed<span>quartos</span></div>
+          <div class="spec">4 bath<span>banheiros</span></div>
+          <div class="spec">2 cars<span>vagas</span></div>
+        </div>
+        <a class="prop-cta" href="https://www.vivareal.com.br/imovel/casa-3-quartos-campeche-florianopolis-com-garagem-219m2-venda-RS2500000-id-2827052415/" target="_blank">View Listing →</a>
       </div>
     </div>
 
     <div class="prop">
-      <div class="prop-img" style="background-image:url('https://resizedimgs.vivareal.com/img/vr-listing/aa0aa01966b31b0902010b8ac2a107bb/casa-com-6-quartos-a-venda-390m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297')">
-        <span class="prop-badge value">Best Deal</span>
-      </div>
-      <div class="prop-body">
-        <div class="prop-price">R$ 2,400,000 <span class="prop-price-usd">~$480,000 USD</span></div>
-        <div class="prop-address">Rua Laureano, Campeche</div>
-        <div class="prop-highlight">390m² with 6 bedrooms, 10 parking spots — incredible space for the price, rental income potential</div>
-        <div class="prop-specs">
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg> 390 m²</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V7H1v10h22v-6c0-2.21-1.79-4-4-4z"/></svg> 6 bed</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 7c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm5 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM4 14v-2c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v2"/></svg> 4 bath</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg> 10 cars</span>
-        </div>
-        <a class="prop-link" href="https://www.vivareal.com.br/imovel/casa-6-quartos-campeche-florianopolis-com-garagem-390m2-venda-RS2400000-id-2870362663/" target="_blank">View on VivaReal →</a>
-      </div>
-    </div>
-
-    <div class="prop">
-      <div class="prop-img" style="background-image:url('https://resizedimgs.vivareal.com/img/vr-listing/909f03bae082bfbd92a0a88aecab0872/casa-com-4-quartos-a-venda-250m-no-armacao-do-pantano-do-sul-florianopolis.webp?action=fit-in&dimension=614x297')">
+      <div class="prop-img">
+        <img src="https://resizedimgs.vivareal.com/img/vr-listing/909f03bae082bfbd92a0a88aecab0872/casa-com-4-quartos-a-venda-250m-no-armacao-do-pantano-do-sul-florianopolis.webp?action=fit-in&dimension=614x297" alt="House in Armação" loading="lazy">
         <span class="prop-badge premium">Armação</span>
       </div>
       <div class="prop-body">
-        <div class="prop-price">R$ 2,500,000 <span class="prop-price-usd">~$500,000 USD</span></div>
-        <div class="prop-address">Rua Arnoldo da Costa Sabino, Armação</div>
-        <div class="prop-highlight">250m² in historic fishing village — stunning coastal views, whale watching</div>
-        <div class="prop-specs">
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg> 250 m²</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V7H1v10h22v-6c0-2.21-1.79-4-4-4z"/></svg> 4 bed</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 7c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm5 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM4 14v-2c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v2"/></svg> 3 bath</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg> 3 cars</span>
+        <div class="prop-prices">
+          <span class="prop-price">R$2,500,000</span>
+          <span class="prop-usd">~$500K USD</span>
         </div>
-        <a class="prop-link" href="https://www.vivareal.com.br/imovel/casa-4-quartos-armacao-do-pantano-do-sul-florianopolis-com-garagem-250m2-venda-RS2500000-id-2870317561/" target="_blank">View on VivaReal →</a>
+        <div class="prop-addr">Rua Arnoldo da Costa Sabino, Armação</div>
+        <div class="prop-note">250m² in historic fishing village. Coastal drama, whale watching, authenticity. Highest appreciation bet.</div>
+        <div class="prop-specs">
+          <div class="spec">250m²<span>built area</span></div>
+          <div class="spec">4 bed<span>quartos</span></div>
+          <div class="spec">3 bath<span>banheiros</span></div>
+          <div class="spec">3 cars<span>vagas</span></div>
+        </div>
+        <a class="prop-cta" href="https://www.vivareal.com.br/imovel/casa-4-quartos-armacao-do-pantano-do-sul-florianopolis-com-garagem-250m2-venda-RS2500000-id-2870317561/" target="_blank">View Listing →</a>
       </div>
     </div>
 
     <div class="prop">
-      <div class="prop-img" style="background-image:url('https://resizedimgs.vivareal.com/img/vr-listing/35c857f942e5df762c03ff0f7ed66132/casa-com-3-quartos-a-venda-120m-no-morro-das-pedras-florianopolis.webp?action=fit-in&dimension=614x297')">
-        <span class="prop-badge">Morro das Pedras</span>
-      </div>
-      <div class="prop-body">
-        <div class="prop-price">R$ 1,800,000 <span class="prop-price-usd">~$360,000 USD</span></div>
-        <div class="prop-address">Servidão Garapuvu do Sul, Morro das Pedras</div>
-        <div class="prop-highlight">Under budget — save $100K+ and get hillside ocean views</div>
-        <div class="prop-specs">
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg> 120 m²</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V7H1v10h22v-6c0-2.21-1.79-4-4-4z"/></svg> 3 bed</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 7c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm5 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM4 14v-2c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v2"/></svg> 2 bath</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg> 3 cars</span>
-        </div>
-        <a class="prop-link" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/morro-das-pedras/casa_residencial/" target="_blank">View on VivaReal →</a>
-      </div>
-    </div>
-
-    <div class="prop">
-      <div class="prop-img" style="background-image:url('https://resizedimgs.vivareal.com/img/vr-listing/3f9a0233e80e38edf9d402869d57ce1d/casa-com-3-quartos-a-venda-193m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297')">
+      <div class="prop-img">
+        <img src="https://resizedimgs.vivareal.com/img/vr-listing/35c857f942e5df762c03ff0f7ed66132/casa-com-3-quartos-a-venda-120m-no-morro-das-pedras-florianopolis.webp?action=fit-in&dimension=614x297" alt="House in Morro das Pedras" loading="lazy">
         <span class="prop-badge value">Under Budget</span>
       </div>
       <div class="prop-body">
-        <div class="prop-price">R$ 1,550,000 <span class="prop-price-usd">~$310,000 USD</span></div>
-        <div class="prop-address">Rua José Elias Lopes, Campeche</div>
-        <div class="prop-highlight">$190K under budget — 193m², could renovate and add value</div>
-        <div class="prop-specs">
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg> 193 m²</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 13c1.66 0 3-1.34 3-3S8.66 7 7 7s-3 1.34-3 3 1.34 3 3 3zm12-6h-8v7H3V7H1v10h22v-6c0-2.21-1.79-4-4-4z"/></svg> 3 bed</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M7 7c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm5 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zM4 14v-2c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v2"/></svg> 3 bath</span>
-          <span class="prop-spec"><svg viewBox="0 0 24 24"><path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99z"/></svg> 2 cars</span>
+        <div class="prop-prices">
+          <span class="prop-price">R$1,800,000</span>
+          <span class="prop-usd">~$360K USD</span>
         </div>
-        <a class="prop-link" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2000000&priceMin=1500000" target="_blank">View on VivaReal →</a>
+        <div class="prop-addr">Servidão Garapuvu do Sul, Morro das Pedras</div>
+        <div class="prop-note">$140K under budget — hillside with ocean views. Use savings for renovation or keep as cushion.</div>
+        <div class="prop-specs">
+          <div class="spec">120m²<span>built area</span></div>
+          <div class="spec">3 bed<span>quartos</span></div>
+          <div class="spec">2 bath<span>banheiros</span></div>
+          <div class="spec">3 cars<span>vagas</span></div>
+        </div>
+        <a class="prop-cta" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/morro-das-pedras/casa_residencial/" target="_blank">View Listing →</a>
+      </div>
+    </div>
+
+    <div class="prop">
+      <div class="prop-img">
+        <img src="https://resizedimgs.vivareal.com/img/vr-listing/3f9a0233e80e38edf9d402869d57ce1d/casa-com-3-quartos-a-venda-193m-no-campeche-florianopolis.webp?action=fit-in&dimension=614x297" alt="House on Rua José Elias Lopes" loading="lazy">
+        <span class="prop-badge value">Value Play</span>
+      </div>
+      <div class="prop-body">
+        <div class="prop-prices">
+          <span class="prop-price">R$1,550,000</span>
+          <span class="prop-usd">~$310K USD</span>
+        </div>
+        <div class="prop-addr">Rua José Elias Lopes, Campeche</div>
+        <div class="prop-note">$190K under budget in Campeche. Buy, renovate, and build equity — or save for a second property.</div>
+        <div class="prop-specs">
+          <div class="spec">193m²<span>built area</span></div>
+          <div class="spec">3 bed<span>quartos</span></div>
+          <div class="spec">3 bath<span>banheiros</span></div>
+          <div class="spec">2 cars<span>vagas</span></div>
+        </div>
+        <a class="prop-cta" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2000000&priceMin=1500000" target="_blank">View Listing →</a>
       </div>
     </div>
 
   </div>
 
-  <div class="tip-box" style="margin-top:30px">
-    <h4>Search Tip</h4>
-    <p>These listings change frequently. For the latest options, search directly on <a href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2500000&priceMin=1500000" target="_blank"><strong>VivaReal</strong></a> (Brazil's #1 real estate portal). Use Google Translate if needed — most listings have photos that speak for themselves. Also check <a href="https://www.imovelweb.com.br" target="_blank"><strong>ImovelWeb</strong></a> and <a href="https://www.olx.com.br" target="_blank"><strong>OLX Brazil</strong></a> for off-market deals.</p>
+  <div class="tip">
+    <h4>These listings update frequently</h4>
+    <p>The links above go directly to VivaReal (Brazil's #1 real estate portal). For the latest options, search directly — use Google Translate if needed. Most listings have photos that speak for themselves. Also check <a href="https://www.imovelweb.com.br" target="_blank"><strong>ImovelWeb</strong></a> and <a href="https://www.olx.com.br" target="_blank"><strong>OLX Brazil</strong></a> for off-market deals.</p>
   </div>
 </div>
 
-<!-- Buyer's Guide -->
+<!-- BUYER'S GUIDE -->
 <div class="section">
   <h2 class="section-title">American Buyer's Guide</h2>
   <p class="section-subtitle">Everything you need to know about purchasing property in Brazil as a US citizen</p>
 
-  <div class="guide-grid">
+  <div class="guide">
     <div class="guide-card">
-      <h3><span class="icon">&#x1f4dc;</span> Legal Requirements</h3>
+      <h3>Legal Requirements</h3>
       <ul>
         <li><strong>Foreigners CAN buy property</strong> in Brazil — same rights as citizens for urban property</li>
-        <li>Get a <strong>CPF number</strong> (Brazilian tax ID) — available at any Brazilian consulate or Receita Federal office</li>
-        <li>Hire a local <strong>advogado imobiliário</strong> (real estate lawyer) — expect R$3-5K</li>
-        <li>All transactions go through a <strong>Cartório</strong> (notary office) — this is where the deed transfers</li>
+        <li>Get a <strong>CPF number</strong> (Brazilian tax ID) at any Brazilian consulate or Receita Federal</li>
+        <li>Hire a local <strong>advogado imobiliário</strong> (real estate lawyer) — R$3-8K</li>
+        <li>All transactions go through a <strong>Cartório</strong> (notary) — this is where the deed transfers</li>
         <li><strong>No restrictions</strong> on oceanfront property for foreigners (unlike rural land)</li>
-        <li>Terreno de marinha: oceanfront land may have federal "marinha" overlay — your lawyer will check</li>
+        <li>Terreno de marinha: oceanfront may have federal overlay — your lawyer checks this</li>
       </ul>
     </div>
 
     <div class="guide-card">
-      <h3><span class="icon">&#x1f4b0;</span> Costs & Taxes</h3>
+      <h3>Costs & Taxes</h3>
       <ul>
-        <li><strong>ITBI</strong> (transfer tax): ~2-3% of declared value, paid by buyer</li>
+        <li><strong>ITBI</strong> (transfer tax): ~2-3% of declared value</li>
         <li><strong>Cartório fees</strong>: ~1-2% for registration</li>
-        <li><strong>Lawyer fees</strong>: R$3,000-8,000 (~$600-1,600)</li>
-        <li><strong>IPTU</strong> (annual property tax): typically R$500-2,000/year — very low vs US</li>
+        <li><strong>Lawyer</strong>: R$3,000-8,000 (~$600-1,600 USD)</li>
+        <li><strong>IPTU</strong> (annual property tax): R$500-2,000/yr — very low vs US</li>
         <li><strong>No annual wealth tax</strong> on property</li>
-        <li><strong>Capital gains</strong>: 15% on profit when you sell (Brazilian tax)</li>
+        <li><strong>Capital gains</strong>: 15% on profit when you sell</li>
         <li><strong>Total closing costs</strong>: ~4-6% of purchase price</li>
       </ul>
     </div>
 
     <div class="guide-card">
-      <h3><span class="icon">&#x1f3e0;</span> The Purchase Process</h3>
+      <h3>Investment Case</h3>
       <ul>
-        <li><strong>1.</strong> Get CPF number (can do at consulate before traveling)</li>
-        <li><strong>2.</strong> Open a Brazilian bank account (Banco do Brasil or Itaú are easiest for foreigners)</li>
-        <li><strong>3.</strong> Find a property and make an offer (verbal → written <em>proposta</em>)</li>
-        <li><strong>4.</strong> Sign <strong>Contrato de Compra e Venda</strong> (purchase agreement) with deposit (usually 10%)</li>
-        <li><strong>5.</strong> Lawyer does due diligence (title search, liens, debts, permits)</li>
-        <li><strong>6.</strong> Transfer funds via international wire (use Wise or similar for best rates)</li>
-        <li><strong>7.</strong> Sign deed at <strong>Cartório</strong> — both parties present</li>
-        <li><strong>8.</strong> Register deed — you're the owner</li>
+        <li><strong>Exchange rate</strong>: BRL at ~5.0/USD vs 3.5 in 2020 — 40%+ buying power</li>
+        <li><strong>Appreciation</strong>: Florianópolis is one of Brazil's top markets (8-12%/yr in BRL)</li>
+        <li><strong>South island</strong> is earlier in its growth curve than north (Jurerê, Ingleses)</li>
+        <li><strong>Rental income</strong>: $100-250/night on Airbnb in high season (Dec-Mar)</li>
+        <li><strong>Infrastructure boom</strong>: new restaurants, coworking, surf schools monthly</li>
+        <li><strong>Remote workers</strong> from São Paulo/Porto Alegre driving demand</li>
+        <li><strong>Supply-constrained</strong>: island geography limits new construction</li>
       </ul>
     </div>
 
     <div class="guide-card">
-      <h3><span class="icon">&#x1f4c8;</span> Investment Case</h3>
+      <h3>Practical Tips</h3>
       <ul>
-        <li><strong>Exchange rate advantage</strong>: BRL at ~5.0/USD vs 3.5 in 2020 — 40%+ more buying power</li>
-        <li><strong>Florianópolis appreciation</strong>: consistently one of Brazil's top-appreciating markets (8-12%/yr in BRL)</li>
-        <li><strong>South island is earlier</strong> in its growth curve than north island (Jurerê, Ingleses)</li>
-        <li><strong>Rental income</strong>: Campeche properties earn $100-250/night on Airbnb in high season (Dec-Mar)</li>
-        <li><strong>Infrastructure growth</strong>: new restaurants, coworking spaces, surf schools arriving monthly</li>
-        <li><strong>Remote work migration</strong>: tech workers from São Paulo/Porto Alegre moving south — driving demand</li>
-        <li><strong>Limited supply</strong>: island geography caps new construction — supply-constrained market</li>
+        <li><strong>Visit first</strong> — spend 2-3 weeks, rent in the area, talk to expats</li>
+        <li><strong>Use Wise (TransferWise)</strong> for money transfers — saves thousands vs banks</li>
+        <li><strong>Hire a fixer/translator</strong> — agents (<em>corretores</em>) mostly speak Portuguese</li>
+        <li><strong>Verify CRECI</strong> — agent licensing number, ask for it</li>
+        <li><strong>Join "Gringos em Floripa"</strong> on Facebook — invaluable expat community</li>
+        <li><strong>Visit in winter</strong> (May-Aug) for realistic conditions and potentially lower prices</li>
+        <li><strong>Power of attorney</strong> if you can't be present for all signings</li>
       </ul>
     </div>
 
     <div class="guide-card">
-      <h3><span class="icon">&#x2708;&#xfe0f;</span> Practical Tips</h3>
+      <h3>Watch Out For</h3>
       <ul>
-        <li><strong>Visit first</strong>: spend 2-3 weeks, rent in the area, talk to expats</li>
-        <li><strong>Fly into GRU or GIG</strong> then connect to FLN (Florianópolis airport)</li>
-        <li><strong>Hire a fixer/translator</strong>: real estate agents here are called <em>corretores</em>, most speak limited English</li>
-        <li><strong>CRECI certification</strong>: verify your agent is licensed (ask for CRECI number)</li>
-        <li><strong>Use Wise (TransferWise)</strong> for money transfers — best rates, saves thousands vs banks</li>
-        <li><strong>Consider a power of attorney</strong> if you can't be present for all signings</li>
-        <li><strong>Join expat groups</strong>: Facebook "Gringos em Floripa" community is invaluable</li>
-        <li><strong>Rainy season</strong>: May-Aug (winter) — visit then to see the "real" conditions, and prices may be slightly lower</li>
+        <li><strong>Irregular construction</strong> — many homes lack full <em>habite-se</em> (occupancy permit)</li>
+        <li><strong>Terreno de marinha</strong> — federal coastal overlay can add fees and complicate resale</li>
+        <li><strong>Squatter risk</strong> — vacant properties can face occupant claims. Hire a property manager.</li>
+        <li><strong>"Gringo pricing"</strong> — always cross-reference on VivaReal for real market rates</li>
+        <li><strong>Flood zones</strong> — some low-lying Campeche areas flood. Check elevation.</li>
+        <li><strong>US tax</strong> — FBAR/FATCA reporting for foreign bank accounts + rental income</li>
       </ul>
     </div>
 
     <div class="guide-card">
-      <h3><span class="icon">&#x26a0;&#xfe0f;</span> Watch Out For</h3>
+      <h3>Why Florianópolis?</h3>
       <ul>
-        <li><strong>Irregular construction</strong>: many homes built without full <em>habite-se</em> (occupancy permit) — your lawyer must verify</li>
-        <li><strong>Terreno de marinha</strong>: federal overlay on coastal land can add annual fees and complicate resale</li>
-        <li><strong>Squatter risk</strong>: if property sits vacant too long, Brazilian law can favor occupants — hire a property manager</li>
-        <li><strong>Overpriced "gringo pricing"</strong>: always cross-reference on VivaReal/ImovelWeb for market rates</li>
-        <li><strong>Flood zones</strong>: some low-lying Campeche areas flood in heavy rain — check elevation</li>
-        <li><strong>US tax obligations</strong>: FBAR and FATCA reporting for foreign bank accounts + rental income</li>
+        <li><strong>#1 quality of life</strong> in Brazil — consistently ranked best city to live</li>
+        <li><strong>42 beaches</strong> on one island — from calm bays to powerful surf breaks</li>
+        <li><strong>Safety</strong> — significantly safer than Rio or São Paulo</li>
+        <li><strong>Tech hub</strong> — "Silicon Island" with 900+ tech companies</li>
+        <li><strong>International airport</strong> (FLN) with direct flights from São Paulo/Rio</li>
+        <li><strong>Growing expat community</strong> — English-speaking services expanding</li>
+        <li><strong>Year-round mild climate</strong> — 15-30°C (60-86°F)</li>
       </ul>
     </div>
   </div>
 </div>
 
-<!-- Recommended Approach -->
+<!-- ACTION PLAN -->
 <div class="section">
-  <h2 class="section-title">Recommended Approach</h2>
-  <p class="section-subtitle">How to go from "interested" to "homeowner" in 60-90 days</p>
-  
-  <div class="guide-grid">
-    <div class="guide-card">
-      <h3>Phase 1: Remote Research (Weeks 1-2)</h3>
+  <h2 class="section-title">Your 60-90 Day Action Plan</h2>
+  <p class="section-subtitle">From "interested" to "homeowner" in three phases</p>
+
+  <div class="steps">
+    <div class="step">
+      <h3>Remote Research (Weeks 1-2)</h3>
       <ul>
         <li>Browse VivaReal daily — save favorites, track prices</li>
-        <li>Join Facebook "Gringos em Floripa" and ask for lawyer/agent recs</li>
+        <li>Join Facebook "Gringos em Floripa" — ask for lawyer and agent recs</li>
         <li>Get CPF at nearest Brazilian consulate</li>
         <li>Open a Wise account and do a test transfer</li>
         <li>Book a 2-3 week trip to Florianópolis</li>
+        <li>Research neighborhoods using this guide</li>
       </ul>
     </div>
-    <div class="guide-card">
-      <h3>Phase 2: In-Person Visit (Weeks 3-5)</h3>
+    <div class="step">
+      <h3>In-Person Visit (Weeks 3-5)</h3>
       <ul>
         <li>Rent an Airbnb in Campeche for 2-3 weeks</li>
-        <li>Visit 15-20 properties across Campeche, Morro das Pedras, and Armação</li>
-        <li>Meet 2-3 lawyers, pick the one you trust</li>
-        <li>Open a Brazilian bank account</li>
+        <li>Visit 15-20 properties across all 4 neighborhoods</li>
+        <li>Meet 2-3 lawyers — pick the one you trust</li>
+        <li>Open a Brazilian bank account (Banco do Brasil or Itaú)</li>
         <li>Make offers on your top 2-3 choices</li>
+        <li>Get a feel for the neighborhood at different times of day</li>
       </ul>
     </div>
-    <div class="guide-card">
-      <h3>Phase 3: Close (Weeks 6-10)</h3>
+    <div class="step">
+      <h3>Close the Deal (Weeks 6-10)</h3>
       <ul>
-        <li>Sign purchase agreement, pay 10% deposit</li>
-        <li>Lawyer does 30-day due diligence</li>
+        <li>Sign purchase agreement — pay 10% deposit</li>
+        <li>Lawyer completes 30-day due diligence</li>
         <li>Wire remaining funds via Wise</li>
-        <li>Sign deed at Cartório</li>
-        <li>Hire property manager if not living there full-time</li>
+        <li>Sign deed at Cartório — bring your passport</li>
+        <li>Hire property manager if not living full-time</li>
         <li>List on Airbnb for rental income</li>
       </ul>
     </div>
   </div>
 </div>
 
-<!-- Search Links -->
+<!-- SEARCH LINKS -->
 <div class="section" style="text-align:center">
-  <h2 class="section-title" style="text-align:center">Start Searching</h2>
-  <p class="section-subtitle">Direct links to the best portals, filtered for the south island</p>
-  <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px">
-    <a class="prop-link" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2500000&priceMin=1500000" target="_blank">Campeche on VivaReal</a>
-    <a class="prop-link" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/morro-das-pedras/casa_residencial/" target="_blank">Morro das Pedras</a>
-    <a class="prop-link" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/armacao-do-pantano-do-sul/casa_residencial/" target="_blank">Armação</a>
-    <a class="prop-link" style="background:var(--coral)" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/?viewType=list&business=SALE&unitTypes=HOME&priceMax=3000000&priceMin=2000000&amenities=PANORAMIC_VIEW" target="_blank">Ocean View Only</a>
+  <h2 class="section-title" style="text-align:center">Start Your Search</h2>
+  <p class="section-subtitle" style="margin-left:auto;margin-right:auto;text-align:center">Direct links to VivaReal, filtered by neighborhood and budget</p>
+  <div class="search-links">
+    <a class="search-btn primary" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/casa_residencial/?priceMax=2500000&priceMin=1500000" target="_blank">Campeche Houses</a>
+    <a class="search-btn primary" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/morro-das-pedras/casa_residencial/" target="_blank">Morro das Pedras</a>
+    <a class="search-btn primary" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/armacao-do-pantano-do-sul/casa_residencial/" target="_blank">Armação</a>
+    <a class="search-btn coral" href="https://www.vivareal.com.br/venda/santa-catarina/florianopolis/bairros/campeche/?viewType=list&business=SALE&unitTypes=HOME&priceMax=3000000&priceMin=2000000&amenities=PANORAMIC_VIEW" target="_blank">Ocean View Only</a>
+    <a class="search-btn green" href="https://www.imovelweb.com.br/casas-venda-campeche-florianopolis.html" target="_blank">ImovelWeb</a>
   </div>
 </div>
 
 </div>
 
 <div class="footer">
-  <p>Prepared with care &middot; February 2026 &middot; Prices and availability change frequently</p>
-  <p style="margin-top:8px">Data sourced from <a href="https://www.vivareal.com.br" target="_blank">VivaReal</a> &middot; Always verify with a local professional before purchasing</p>
+  <p><strong>Prepared with care — February 2026</strong></p>
+  <p>Prices and availability change frequently. Always verify with a local professional before purchasing.</p>
+  <p style="margin-top:12px">Data sourced from <a href="https://www.vivareal.com.br" target="_blank">VivaReal</a> · Photos from listings and <a href="https://unsplash.com" target="_blank">Unsplash</a></p>
 </div>
 
 </body>
